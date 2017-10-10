@@ -2,7 +2,7 @@ Welcome to the microDrone wiki!
 **Installation**
 Following are the steps required to start working with the source code of the microDrone.  
 1. Open a command line in windows and move to the folder in which you want to host the code.
-   The following command will help you if you want to use the Documents folder:  
+---The following command will help you if you want to use the Documents folder:  
       cd C:\users\YOUR_USER\Documments  
 2-.Once in there clone the project using the following command:    
    git clone https://github.com/ramirocf/microDrone.git    
