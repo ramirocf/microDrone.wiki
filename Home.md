@@ -6,7 +6,7 @@ Following are the steps required to start working with the source code of the mi
       `cd C:\users\YOUR_USER\Documments`  
 2-.Once in there clone the project using the following command:    
    `git clone https://github.com/ramirocf/microDrone.git`    
-3-.Because you do not want to modify the master branch, you may create your own dev branch
+3-.Because you do not want to modify the master branch, you may create your own dev branch  
    `git checkout -b "YOUR_NAME-dev"`  
 
 After this your branch is ready and you can start working in your modifications.  
