@@ -9,12 +9,12 @@ Following are the steps required to start working with the source code of the mi
 3-.Because you do not want to modify the master branch, you may create your own dev branch
    git checkout -b "YOUR_NAME-dev"  
 
-After this your branch is ready and you can start working in your modifications.
-Once you are sure your code is working, just add the modified files using:
-  git add FILES_TO_ADD
-  git commit -all -m "YOUR MESSAGE"
-  git push origin YOUR_BRANCH_NAME
-These are the basic steps required to contribute from scratch to the microDrone project
+After this your branch is ready and you can start working in your modifications.  
+Once you are sure your code is working, just add the modified files using:  
+  git add FILES_TO_ADD  
+  git commit -all -m "YOUR MESSAGE"  
+  git push origin YOUR_BRANCH_NAME  
+These are the basic steps required to contribute from scratch to the microDrone project  
 
 
 
